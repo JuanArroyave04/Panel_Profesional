@@ -1,0 +1,33 @@
+
+> semana16-qa-retroalimentacion-final@1.0.0 start
+> concurrently "npm run db" "npm run dev"
+
+[0] 
+[0] > semana16-qa-retroalimentacion-final@1.0.0 db
+[0] > json-server --watch db.json --port 3001
+[0] 
+[1] 
+[1] > semana16-qa-retroalimentacion-final@1.0.0 dev
+[1] > node scripts/frontend-server.mjs
+[1] 
+[1] Frontend disponible en http://localhost:5173
+[0] --watch/-w can be omitted, JSON Server 1+ watches for file changes by default
+[0] JSON Server started on PORT :3001
+[0] Press CTRL-C to stop
+[0] Watching db.json...
+[0] 
+[0] ♡⸜(˶˃ ᵕ ˂˶)⸝♡
+[0] 
+[0] Index:
+[0] http://localhost:3001/
+[0] 
+[0] Static files:
+[0] Serving ./public directory if it exists
+[0] 
+[0] Endpoints:
+[0] http://localhost:3001/bugs
+[0] http://localhost:3001/coevaluaciones
+[0] http://localhost:3001/mejoras
+[0] http://localhost:3001/checklist
+[0] npm run db exited with code 4294967295
+[1] npm run dev exited with code 4294967295

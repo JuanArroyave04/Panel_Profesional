@@ -1,0 +1,23 @@
+{
+  "name": "semana16-qa-retroalimentacion-final",
+  "version": "1.0.0",
+  "description": "Actividad Semana 16: QA, retroalimentacion entre pares y plan de mejora del proyecto web final.",
+  "type": "module",
+  "scripts": {
+    "db": "json-server --watch db.json --port 3001",
+    "dev": "node scripts/frontend-server.mjs",
+    "start": "concurrently \"npm run db\" \"npm run dev\"",
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "bootstrap": "latest",
+    "bootstrap-icons": "latest",
+    "chart.js": "latest",
+    "sweetalert2": "latest"
+  },
+  "devDependencies": {
+    "concurrently": "latest",
+    "json-server": "latest"
+  }
+}
